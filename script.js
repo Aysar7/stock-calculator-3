@@ -169,6 +169,10 @@ document.getElementById("sellClearing")
 .innerHTML =
 "RM" + sellClearing.toFixed(2);
 
+document.getElementById("sellStamp")
+.innerHTML =
+"RM" + sellStamp.toFixed(2);
+
 document.getElementById("netSell")
 .innerHTML =
 "RM" + formatRM(netSell);
